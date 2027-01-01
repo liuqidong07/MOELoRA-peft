@@ -30,7 +30,7 @@ class chatglm1_train(object):
 
         if self.task:
             model_inputs["task_id"] = []
-            task_dict = json.load(open("datasets/task_dataset.json", "r"))
+            task_dict = json.load(open("data/task_dataset.json", "r"))
             task_dict = task_dict["str2id"]
 
 
@@ -109,7 +109,7 @@ class chatglm1_eval(object):
 
         if self.task:
             task_id = []
-            task_dict = json.load(open("datasets/task_dataset.json", "r"))
+            task_dict = json.load(open("data/task_dataset.json", "r"))
             task_dict = task_dict["str2id"]
 
         for i in range(len(examples[self.prompt_column])):
